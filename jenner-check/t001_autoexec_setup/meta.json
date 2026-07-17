@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_autoexec_setup",
+  "source_file": "Program/autoexec.sas",
+  "source_blob_sha": "720158f66b6fb927b908a7a178f07d7ed6128394",
+  "source_commit": "89155696ed0ffe5768fc45bc7a4c372462408789",
+  "notes": "autoexec.sas is pure study environment bootstrap (LIBNAMEs against an inaccessible &base2 clinical-grid path, %includes of macros living outside the repo, and a block of study-specific globals: __protocol/__sponsor, cvn_line1_head1/cvn_line1_foot1 title-footnote variables, bold_titles/align_title/fnt_size_table formatting flags). This bundle reproduces that setup pattern (same global names, same libname-to-a-stable-CRF-library idiom, same validvarname=upcase/missing=' '/orientation=landscape options block) against 12 rows of mock CRF demographics data standing in for the inaccessible &base2 path, then drives PROC FREQ and PROC MEANS off it using the study's own title/footnote macro variables."
+}

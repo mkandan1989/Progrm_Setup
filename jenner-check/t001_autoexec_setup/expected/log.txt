@@ -1,0 +1,24 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library CRF assigned path=/tmp/work/r_db0a64982b0842a8b7d3113955a1be1c/work/36974b96-76a9-4f45-bc17-4d3ad2b76b11.
+NOTE: Option VALIDVARNAME changed to UPCASE.
+NOTE: Option ORIENTATION changed to LANDSCAPE.
+NOTE: Option MISSING changed to  .
+NOTE: DATA crf.demographics
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote crf.demographics (12 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to DSUR F60089IV101.
+NOTE: Option TITLE2 changed to Pierre Fabre Medicament.
+NOTE: Option FOOTNOTE1 changed to Sources: F60089IV101 - Version Date: &sysdate9..
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_arm_sex.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

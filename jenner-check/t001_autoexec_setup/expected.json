@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-17T03:05:00Z",
+  "_captured_run_id": "r_db0a64982b0842a8b7d3113955a1be1c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Library CRF assigned path=",
+    "NOTE: Read 12 rows from DATALINES.",
+    "NOTE: Wrote crf.demographics (12 rows, 5 columns).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
